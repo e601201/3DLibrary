@@ -302,7 +302,6 @@ def setup_material_preview(scene):
     ライトには依存しない(ライトの無い .blend でも暗くならない)。"""
     hdri = os.path.join(bpy.utils.system_resource("DATAFILES"), "studiolights", "world", STUDIO_HDRI)
     world = bpy.data.worlds.new("3dlibrary_studio")
-    world.use_nodes = True
     nodes, links = world.node_tree.nodes, world.node_tree.links
     nodes.clear()
     env = nodes.new("ShaderNodeTexEnvironment")
